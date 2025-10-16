@@ -1,0 +1,36 @@
+/**
+ * @name Resident Evil 4 Theme
+ * @author Kevin
+ * @version 1.0
+ * @description A dark, symbolic RE4 theme with Umbrella-inspired colors and cinematic flair
+ * @source https://github.com/BetterDiscord/themes
+ */
+
+@import url("https://raw.githack.com/BetterDiscord/themes/master/BasicBackground.theme.css");
+
+:root {
+  /* --- Hintergrund --- */
+  --background-image: url("https://files.catbox.moe/kak8u7.jpg");
+  --background-blur: 2px;
+  --background-brightness: 0.35;
+
+  /* --- Farben --- */
+  --main-color: #8b0000;            /* Blutrot */
+  --hover-color: #aa0000;           /* Helles Blutrot */
+  --text-normal: #e0e0e0;           /* Kaltes Lichtgrau */
+  --text-muted: #888888;            /* Nebelgrau */
+
+  /* --- Transparenz --- */
+  --chat-opacity: 0.6;
+  --guilds-opacity: 0.5;
+  --settings-blur: 3px;
+
+  /* --- Scrollbar --- */
+  --scrollbar-color: rgba(255, 255, 255, 0.2);
+  --scrollbar-hover-color: rgba(255, 255, 255, 0.4);
+
+  /* --- Symbolik --- */
+  --accent-color: #d40000;          /* Umbrella-Rot */
+  --link-color: #c0c0c0;
+  --mention-color: #ff0000;
+}
